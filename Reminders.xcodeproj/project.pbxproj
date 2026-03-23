@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		B26A719B2F6A074300F4E95C /* Reminders.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Reminders.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B26A719B2F6A074300F4E95C /* Reminders.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = Reminders.app; path = "/Users/oliviamoomaw/Desktop/App_TeamIOS/code/ios-bootcamp/Reminders/build/Debug-iphoneos/Reminders.app"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,16 +33,7 @@
 			isa = PBXGroup;
 			children = (
 				B26A719D2F6A074300F4E95C /* Reminders */,
-				B26A719C2F6A074300F4E95C /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		B26A719C2F6A074300F4E95C /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				B26A719B2F6A074300F4E95C /* Reminders.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -95,7 +86,7 @@
 			mainGroup = B26A71922F6A074300F4E95C;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = B26A719C2F6A074300F4E95C /* Products */;
+			productRefGroup = B26A71922F6A074300F4E95C;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (

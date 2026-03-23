@@ -1,3 +1,11 @@
+//
+//  ColorChooser.swift
+//  Reminders
+//
+//  Created by Olivia Moomaw on 3/17/26.
+//
+import SwiftUI
+
 struct ColorChooser: View {
     @Binding var selectedColor: Color
     
